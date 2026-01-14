@@ -3,8 +3,10 @@
 This is a **teaching chatbot** designed for **K-12 Science education**.
 The chatbot acts as a **Grade 10 Science tutor**, providing clear explanations, engaging examples, and follow-up questions to help students learn effectively.
 
+
 🔗 **Live Demo:**  
 https://science-chatbot-five.vercel.app/
+
 
 
 ✨ **Features**
@@ -13,6 +15,7 @@ https://science-chatbot-five.vercel.app/
 - Follow-up questions to encourage critical thinking
 - Free-tier LLM integration (Gemini)
 - Frontend + Backend using Next.js App Router
+
 
 
 🚀 **Getting Started (Local Development)**
@@ -44,12 +47,14 @@ app/page.js
 Changes update automatically.
 
 
+
 🧠 **Tech Stack**
 - **Framework:** Next.js (App Router)
 - **Language:** JavaScript
 - **AI Model:** Google Gemini (Free Tier)
 - **Styling:** Tailwind CSS
 - **Deployment:** Vercel
+
 
 
 🌐 **Deployment**
@@ -59,11 +64,14 @@ Deployment guide:
 https://nextjs.org/docs/app/building-your-application/deploying
 
 
+
 📌 **Project Purpose**
 This project was built as a **teaching chatbot** to support K-12 learners by:
 - Simplifying complex science concepts
 - Encouraging curiosity
 - Providing structured, tutor-style responses
+
+
 
 🚧 **Project Status**
 
