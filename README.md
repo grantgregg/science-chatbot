@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+🧪 **K-12 Science Teaching Chatbot**
 
-## Getting Started
+This is a **teaching chatbot** designed for **K-12 Science education**.
+The chatbot acts as a **Grade 10 Science tutor**, providing clear explanations, engaging examples, and follow-up questions to help students learn effectively.
 
-First, run the development server:
+🔗 **Live Demo:**  
+https://science-chatbot-five.vercel.app/
+
+
+✨ **Features**
+- Interactive Science chatbot (Physics, Biology, Chemistry, Earth Science)
+- Clear, student-friendly explanations
+- Follow-up questions to encourage critical thinking
+- Free-tier LLM integration (Gemini)
+- Frontend + Backend using Next.js App Router
+
+
+🚀 **Getting Started (Local Development)**
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser at:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Edit the main page:
 
-## Learn More
+```bash
+app/page.js
+```
 
-To learn more about Next.js, take a look at the following resources:
+Changes update automatically.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+🧠 **Tech Stack**
+- **Framework:** Next.js (App Router)
+- **Language:** JavaScript
+- **AI Model:** Google Gemini (Free Tier)
+- **Styling:** Tailwind CSS
+- **Deployment:** Vercel
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+🌐 **Deployment**
+This project is deployed on **Vercel**.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Deployment guide:  
+https://nextjs.org/docs/app/building-your-application/deploying
+
+
+📌 **Project Purpose**
+This project was built as a **teaching chatbot** to support K-12 learners by:
+- Simplifying complex science concepts
+- Encouraging curiosity
+- Providing structured, tutor-style responses
