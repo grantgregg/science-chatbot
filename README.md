@@ -64,3 +64,14 @@ This project was built as a **teaching chatbot** to support K-12 learners by:
 - Simplifying complex science concepts
 - Encouraging curiosity
 - Providing structured, tutor-style responses
+
+🚧 **Project Status**
+
+This project is **still under active development**.
+Future enhancements may include:
+- Improved lesson flow and tutoring strategies
+- Additional K-12 subjects and grade levels
+- Better UI/UX for students
+- Performance and reliability improvements
+
+Continuous updates and refinements are planned to further enhance the learning experience.
